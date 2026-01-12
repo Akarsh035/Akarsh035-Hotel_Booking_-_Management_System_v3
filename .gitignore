@@ -7,10 +7,9 @@ node_modules/
 target/
 *.class
 
-# IntelliJ
+# IDE
 .idea/
 *.iml
 
 # OS junk
 .DS_Store
-sss
