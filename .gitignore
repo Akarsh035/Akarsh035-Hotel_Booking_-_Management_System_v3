@@ -1,0 +1,16 @@
+# Node
+node_modules/
+.env
+.env.*
+
+# Java / Spring
+target/
+*.class
+
+# IntelliJ
+.idea/
+*.iml
+
+# OS junk
+.DS_Store
+sss
